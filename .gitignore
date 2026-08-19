@@ -1,0 +1,24 @@
+# build output
+/build
+*.log
+.state
+
+# OCaml compiled artifacts
+*.cmi
+*.cmx
+*.cmo
+*.cmxs
+*.cma
+*.cmxa
+*.o
+*.a
+
+# btest scratch
+tests/.tmp
+tests/.btest.failed.dat
+.btest.failed.dat
+
+# configure/tooling cruft
+configure.err
+.cache
+.DS_Store
